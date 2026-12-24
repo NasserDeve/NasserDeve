@@ -27,7 +27,6 @@
 | **Bank System (Part 2)** | Clients + Deposit, Withdraw & Total Balances | [View](https://github.com/NasserDeve/Project-2-Bank-System-Management) |
 | **Math Quiz Game** | Difficulty levels, operations & score tracking | [View](https://github.com/NasserDeve/MathQuizGame-CPP) |
 | **Rock, Paper, Scissors** | Multi-round console game with color feedback | [View](https://github.com/NasserDeve/StonePaperScissors-CPP) |
-| **Simple Calculator** | OOP (`clCalculator`) with undo & clear | [View](https://github.com/NasserDeve/CalculatorProject) |
 
 ---
 
