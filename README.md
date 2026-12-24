@@ -7,7 +7,7 @@
 
 ## 🛠️ Technologies I Use
 - **Languages:** C++, C#
-- **Tools:** Visual Studio, Git, GitHub, Unity, Godot 4
+- **Tools:** Visual Studio, GitHub, Unity, Godot 4
 
 ---
 
@@ -22,6 +22,7 @@
 | :--- | :--- | :--- |
 | **Bank System (Part 1)** | CRUD client management with `Clients.txt` (`#//#`) | [View](https://github.com/NasserDeve/Project-1-Bank-System-Management) |
 | **Bank System (Part 2)** | Clients + Deposit, Withdraw & Total Balances | [View](https://github.com/NasserDeve/Project-2-Bank-System-Management) |
+| **Advanced Bank System** | Auth, bitwise permissions, users & clients management | [View](https://github.com/NasserDeve/Advanced-Bank-System) |
 | **Math Quiz Game** | Difficulty levels, operations & score tracking | [View](https://github.com/NasserDeve/MathQuizGame-CPP) |
 | **Rock, Paper, Scissors** | Multi-round console game with color feedback | [View](https://github.com/NasserDeve/StonePaperScissors-CPP) |
 | **Simple Calculator** | OOP (`clCalculator`) with undo & clear | [View](https://github.com/NasserDeve/CalculatorProject) |
