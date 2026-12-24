@@ -33,5 +33,5 @@
 ## 📫 Connect with Me
 [![GitHub](https://img.shields.io/badge/GitHub-NasserDeve-181717?style=for-the-badge&logo=github)](https://github.com/NasserDeve)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-[![X](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)]([https://www.linkedin.com/](https://x.com/nasserdeve))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://x.com/nasserdeve)
 
