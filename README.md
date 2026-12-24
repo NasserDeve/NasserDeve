@@ -8,8 +8,8 @@
 ---
 
 ## 🛠️ Technologies I Use
-- **Languages:** C++, C#, HTML/CSS/JavaScript
-- **Tools:** Visual Studio, VS Code, Git, GitHub, Unity, Godot 4, OBS Studio
+- **Languages:** C++
+- **Tools:** Visual Studio, Git, GitHub, Unity, Godot 4
 
 ---
 
