@@ -14,9 +14,24 @@
 ---
 
 ## 📊 GitHub Stats
-![NasserDeve's GitHub stats](https://github-readme-stats.vercel.app/api?username=NasserDeve&show_icons=true&theme=radical)
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=NasserDeve&show_icons=true&theme=radical" alt="NasserDeve's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasserDeve&layout=compact&theme=radical" alt="Top Languages" />
+</p>
+
+---
+
+## 🧩 Featured C++ Projects
+| Project | Description | Repo |
+| :--- | :--- | :--- |
+| **Bank System (Part 1)** | CRUD client management with `Clients.txt` (`#//#`) | [View](https://github.com/NasserDeve/Project-1-Bank-System-Management) |
+| **Bank System (Part 2)** | Clients + Deposit, Withdraw & Total Balances | [View](https://github.com/NasserDeve/Project-2-Bank-System-Management) |
+| **Math Quiz Game** | Difficulty levels, operations & score tracking | [View](https://github.com/NasserDeve/MathQuizGame-CPP) |
+| **Rock, Paper, Scissors** | Multi-round console game with color feedback | [View](https://github.com/NasserDeve/StonePaperScissors-CPP) |
+| **Simple Calculator** | OOP (`clCalculator`) with undo & clear | [View](https://github.com/NasserDeve/CalculatorProject) |
 
 ---
 
 ## 📫 Connect with Me
-- GitHub: [NasserDeve](https://github.com/NasserDeve)
+[![GitHub](https://img.shields.io/badge/GitHub-NasserDeve-181717?style=for-the-badge&logo=github)](https://github.com/NasserDeve)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
