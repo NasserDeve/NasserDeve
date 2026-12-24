@@ -8,7 +8,7 @@
 ---
 
 ## 🛠️ Technologies I Use
-- **Languages:** C++
+- **Languages:** C++, C#
 - **Tools:** Visual Studio, Git, GitHub, Unity, Godot 4
 
 ---
