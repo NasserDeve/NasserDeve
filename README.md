@@ -1,20 +1,17 @@
 # 👋 Hi, I'm Nasser Al-Sharari
 
 🎓 Computer Networks Graduate (Al-Jouf College of Technology)  
-💻 C++ & 2D Indie Game Developer (NasserDev) | Building Practical Projects  
-
-📫 Reach me at: [LinkedIn](https://www.linkedin.com/)
+💻 C++ & 2D Indie Game Developer (NasserDev) | OOP Enthusiast | Building practical projects step by step  
 
 ---
 
 ## 🛠️ Technologies I Use
-- **Languages:** C++, C#
-- **Tools:** Visual Studio, Git, GitHub, Unity, Godot 4
+- **Languages:** C++, C#, HTML/CSS/JavaScript
+- **Tools:** Visual Studio, VS Code, Git, GitHub, Unity, Godot 4, OBS Studio
 
 ---
 
 ## 📊 GitHub Stats
-
 ![NasserDeve's GitHub stats](https://github-readme-stats.vercel.app/api?username=NasserDeve&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NasserDeve&layout=compact&theme=radical)
 
@@ -27,10 +24,10 @@
 | **Bank System (Part 2)** | Clients + Deposit, Withdraw & Total Balances | [View](https://github.com/NasserDeve/Project-2-Bank-System-Management) |
 | **Math Quiz Game** | Difficulty levels, operations & score tracking | [View](https://github.com/NasserDeve/MathQuizGame-CPP) |
 | **Rock, Paper, Scissors** | Multi-round console game with color feedback | [View](https://github.com/NasserDeve/StonePaperScissors-CPP) |
+| **Simple Calculator** | OOP (`clCalculator`) with undo & clear | [View](https://github.com/NasserDeve/CalculatorProject) |
 
 ---
 
 ## 📫 Connect with Me
 [![GitHub](https://img.shields.io/badge/GitHub-NasserDeve-181717?style=for-the-badge&logo=github)](https://github.com/NasserDeve)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
-
+[![Snapchat](https://img.shields.io/badge/Snapchat-@nasserdeve-FFFC00?style=for-the-badge&logo=snapchat&logoColor=black)](https://snapchat.com/@nasserdeve)
