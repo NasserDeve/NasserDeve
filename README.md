@@ -14,10 +14,9 @@
 ---
 
 ## 📊 GitHub Stats
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=NasserDeve&show_icons=true&theme=radical" alt="NasserDeve's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NasserDeve&layout=compact&theme=radical" alt="Top Languages" />
-</p>
+
+![NasserDeve's GitHub stats](https://github-readme-stats.vercel.app/api?username=NasserDeve&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=NasserDeve&layout=compact&theme=radical)
 
 ---
 
